@@ -32,7 +32,7 @@
 | Project | What it does |
 |---|---|
 | 🌙 **[n8watch-web](https://github.com/1sLpN/n8watch-web)** | Read-only internal network audit with a web console: scheduled scans, 51 findings across relay/MitM, cleartext, attack surface and AD, trend and exposure score, SIEM-ready JSON. No exploits, no brute force, no coercion. AGPL-3.0. |
-| 🕸️ **scavve** | Read-only AD enumeration and attack-path mapping: Bash collector + Python analyzer, report and dashboard with console, graph (BloodHound) and report views. |
+| 🕸️ **scavve (not released yet)** | Read-only AD enumeration and attack-path mapping: Bash collector + Python analyzer, report and dashboard with console, graph (BloodHound) and report views. |
 
 ### 🏗️ Also
 
