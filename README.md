@@ -5,12 +5,7 @@
   I break things in the lab, catch them in the logs, and automate the boring parts in between.
 </p>
 
-<p align="center">
-  <img alt="Detection engineering" src="https://img.shields.io/badge/detection-engineering-57b8ff?style=flat-square&labelColor=0a0e16">
-  <img alt="Active Directory" src="https://img.shields.io/badge/Active%20Directory-attack%20%26%20defense-56e0bf?style=flat-square&labelColor=0a0e16">
-  <img alt="Pentesting" src="https://img.shields.io/badge/pentesting-authorized-ff8a96?style=flat-square&labelColor=0a0e16">
-  <img alt="Tooling" src="https://img.shields.io/badge/tooling-Python%20%C2%B7%20Bash-ffd24a?style=flat-square&labelColor=0a0e16">
-</p>
+
 
 ---
 
